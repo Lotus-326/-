@@ -1,0 +1,15 @@
+# SolidWorks 临时/锁定文件
+~$*
+*.tmp
+*.bak
+*.swp
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 过程打包件（原始零件/图纸已单独入库，避免重复）
+*.zip
+*.rar
+*.7z
