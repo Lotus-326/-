@@ -13,3 +13,9 @@ desktop.ini
 *.zip
 *.rar
 *.7z
+
+# 图纸中间格式与日志（PDF 工程图已单独入库）
+*.dwg
+*.DXF
+plot.log
+plot.log.*

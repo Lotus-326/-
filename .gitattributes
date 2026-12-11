@@ -1,0 +1,22 @@
+# 文本：统一按仓库内实际内容存储，避免跨平台换行符改动
+* text=auto
+
+# CAD 二进制：禁止任何换行/编码转换
+*.SLDPRT -text
+*.SLDASM -text
+*.SLDDRW -text
+*.STEP -text
+*.STP -text
+*.PDF -text
+*.pdf -text
+*.xls -text
+*.xlsx -text
+*.dwg -text
+*.DXF -text
+*.zip -text
+
+# 语言统计（GitHub 仓库首页不把 CAD 文件当作代码）
+*.SLDPRT linguist-vendored
+*.SLDASM linguist-vendored
+*.SLDDRW linguist-vendored
+*.STEP linguist-vendored
